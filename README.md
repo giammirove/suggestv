@@ -4,6 +4,23 @@ A TV show tracker that runs entirely in your browser. Keep track of the episodes
 
 **Try it:** https://giammirove.github.io/suggestv/
 
+## Screenshots
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="screenshots/my-shows.webp" alt="My shows: the next episode to watch for each show"><br><b>My shows</b>: what to watch next for every show you follow.</td>
+    <td width="33%" valign="top"><img src="screenshots/upcoming.webp" alt="Upcoming: episodes airing soon"><br><b>Upcoming</b>: new episodes, soonest first.</td>
+    <td width="33%" valign="top"><img src="screenshots/discover.webp" alt="Discover: a featured series and personal suggestions"><br><b>Discover</b>: popular series and suggestions based on what you watch.</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="screenshots/show-details.webp" alt="Show details: seasons, progress and similar shows"><br><b>Show details</b>: track seasons and episodes, and find more like it.</td>
+    <td width="33%" valign="top"><img src="screenshots/stats.webp" alt="Stats: total watch time and a calendar of watch activity"><br><b>Stats</b>: total watch time and a calendar of your activity.</td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
+<sub>Screenshots use a demo library of real shows from TVmaze.</sub>
+
 ## Features
 
 - **My shows**: mark episodes as watched, including rewatches and watch dates.
