@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#11151c" />
+    <title>Suggestv · TV show tracker</title>
+    <link rel="manifest" href="app.webmanifest" />
+    <link rel="apple-touch-icon" href="assets/suggestv-180.png" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="assets/viewport.js"></script>
+    <script defer src="assets/vendor/fflate-0.8.1.js"></script>
+    <script defer src="assets/library-scan.js"></script>
+    <script defer src="assets/tv-time.js"></script>
+    <script defer src="assets/trakt.js"></script>
+    <script defer src="assets/backup.js"></script>
+    <script defer src="assets/drive.js"></script>
+    <script defer src="assets/drive-auto.js"></script>
+    <script defer src="assets/stats.js"></script>
+    <script defer src="assets/ratings.js"></script>
+    <script defer src="assets/related.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#library" id="library-nav"><i class="library-icon" aria-hidden="true"></i>My shows</a>
+      <a href="#upcoming" id="upcoming-nav"><i class="calendar-icon" aria-hidden="true"></i>Upcoming</a>
+      <a href="#discover" id="discover-nav"><i class="discover-icon" aria-hidden="true"></i>Discover</a>
+      <a href="#stats" id="stats-nav"><i class="stats-icon" aria-hidden="true"></i>Stats<span id="drive-attention" aria-label="Google Drive needs attention" hidden>!</span></a>
+    </nav>
+    <button type="button" id="open-search" class="search-fab" aria-label="Search shows"
+      aria-haspopup="dialog" aria-controls="search" title="Search shows (/)">
+      <i class="magnifier" aria-hidden="true"></i>
+    </button>
+    <div id="page-scroll">
+      <main class="shell" id="main"><p>Loading shows…</p></main>
+      <footer class="shell">
+        <span class="footer-logo">suggestv</span
+        ><span
+          >Show data &amp; artwork from
+          <a href="https://www.tvmaze.com/">TVmaze</a> ·
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+            >CC BY-SA</a
+          ></span
+        >
+      </footer>
+    </div>
+    <input type="file" id="tv-time-file" accept=".zip,application/zip,application/x-zip-compressed" hidden />
+    <dialog id="details" aria-labelledby="detail-title">
+      <button type="button" class="close" data-action="close" aria-label="Close show details"></button>
+      <button type="button" id="related-back" class="related-back" data-action="related-back" hidden></button>
+      <div id="detail-body"></div>
+      <section id="similar-shows" class="related-shows" aria-labelledby="similar-title">
+        <h3 id="similar-title">More like this</h3>
+        <div id="similar-results"></div>
+      </section>
+    </dialog>
+    <dialog id="search" aria-label="Search shows">
+      <div class="search-head">
+        <i class="magnifier" aria-hidden="true"></i
+        ><input
+          type="search"
+          id="query"
+          aria-label="Search by show title"
+          placeholder="Search by show title…"
+          autocomplete="off"
+        />
+      </div>
+      <button type="button" class="close" data-action="close" aria-label="Close search"></button>
+      <div id="search-results" class="search-results"></div>
+    </dialog>
+    <dialog id="stats-shows" aria-labelledby="show-list-title">
+      <button type="button" class="close" data-action="close" aria-label="Close show list"></button>
+      <div class="show-list-body library">
+        <header class="show-list-head"><h1 id="show-list-title"></h1><small id="show-list-total"></small></header>
+        <div id="show-list-results"></div>
+      </div>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <noscript>Turn on JavaScript to use your tracker.</noscript>
+  </body>
+</html>
