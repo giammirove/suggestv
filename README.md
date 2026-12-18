@@ -37,15 +37,9 @@ There's no account and no server. Your library is stored only in your browser on
 
 ## Run it locally
 
-It's plain HTML, CSS and JavaScript with no build step. Serve the folder with any static file server, for example:
+It's plain HTML, CSS and JavaScript with no build step and nothing to install. Open `index.html` in your browser, or `mobile-preview.html` for a phone-sized preview on desktop.
 
-```sh
-python3 -m http.server 8000
-```
-
-Then open http://localhost:8000/. You can also open `mobile-preview.html` for a phone-sized preview on desktop.
-
-Google Drive backup needs an OAuth client that lists your origin as an authorized JavaScript origin, so it won't work on a fork until you set up your own client ID in `assets/drive.js`. Everything else works without setup.
+Google Drive backup is the exception: it only works on a website whose address is registered with the app's Google sign-in, so it won't work from a local file or on a fork until you set up your own client ID in `assets/drive.js`. Everything else works without setup.
 
 ## Credits
 
