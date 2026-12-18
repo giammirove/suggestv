@@ -43,6 +43,7 @@ Google Drive backup is the exception: it only works on a website whose address i
 
 ## Credits
 
+- Built with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding assistant.
 - Show data and artwork from [TVmaze](https://www.tvmaze.com/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - Discover charts from [Cinemeta](https://v3-cinemeta.strem.io/).
 - ZIP handling by [fflate](https://github.com/101arrowz/fflate) (MIT, see `assets/vendor/fflate-LICENSE.txt`).
