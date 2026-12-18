@@ -6,13 +6,13 @@ const scopePath = new URL(scope).pathname;
 // Old saved libraries and ZIPs may refer to local posters by relative path.
 const legacyPoster = url => /^assets\/\d+-poster\.webp$/.test(new URL(url).pathname.slice(scopePath.length));
 const prefix = `suggestv:${scope}:`;
-const version = `${prefix}${release?.id || "75"}`;
+const version = `${prefix}${release?.id || "76"}`;
 
 async function downloadApp() {
   const cache = await caches.open(version);
   const url = (path) => new URL(path, scope).href;
   const files = [
-    "index.html", "mobile-preview.html", "style.css", "app.js", "app.webmanifest", "assets/stats.js", "assets/viewport.js", "assets/library-scan.js",
+    "index.html", "style.css", "app.js", "app.webmanifest", "assets/stats.js", "assets/viewport.js", "assets/library-scan.js",
     "assets/tv-time.js", "assets/trakt.js", "assets/backup.js", "assets/drive.js", "assets/drive-auto.js", "assets/ratings.js", "assets/related.js", "assets/vendor/fflate-0.8.1.js",
     "assets/suggestv-180.png", "assets/suggestv-192.png", "assets/suggestv-512.png", "assets/favicon.png",
   ];
@@ -43,7 +43,7 @@ self.addEventListener("fetch", event => {
   const url = new URL(request.url);
   if (request.method !== "GET" || !url.href.startsWith(scope)) return;
   const page = url.pathname.slice(new URL(scope).pathname.length) || "index.html";
-  if (request.mode === "navigate" && ["index.html", "mobile-preview.html"].includes(page)) {
+  if (request.mode === "navigate" && page === "index.html") {
     event.respondWith((async () => {
       try {
         return await fetch(request, { cache: "reload" });

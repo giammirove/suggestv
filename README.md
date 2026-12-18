@@ -37,7 +37,7 @@ There's no account and no server. Your library is stored only in your browser on
 
 ## Run it locally
 
-It's plain HTML, CSS and JavaScript with no build step and nothing to install. Open `index.html` in your browser, or `mobile-preview.html` for a phone-sized preview on desktop.
+It's plain HTML, CSS and JavaScript with no build step and nothing to install. Open `index.html` in your browser. For a phone-sized view on desktop, use your browser's responsive design mode.
 
 Google Drive backup is the exception: it only works on a website whose address is registered with the app's Google sign-in, so it won't work from a local file or on a fork until you set up your own client ID in `assets/drive.js`. Everything else works without setup.
 
